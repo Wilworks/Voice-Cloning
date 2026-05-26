@@ -1,0 +1,21 @@
+# requirements for Voice-Cloning-Qwen3-TTS (inferred from 01_voice-cloning.ipynb)
+# The notebook imports `qwen_tts` and `soundfile`.
+# Pip package names may differ from module names (e.g. `qwen-tts` installs module `qwen_tts`).
+
+qwen-tts
+torch>=2.0.0
+torchaudio>=2.0.0
+transformers>=4.30.0
+accelerate>=0.20.0
+sentencepiece
+safetensors
+huggingface-hub
+numpy
+scipy
+librosa
+soundfile
+sounddevice
+pydub
+tqdm
+
+# Note: `ffmpeg` is required by some audio libraries (install via system package manager).

@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Python virtual environment (voice is a venv)
+voice/
+venv/
+.venv/
+env/
+ENV/
+
+# Output generated audio files (while keeping the reference audio)
+cloned_speech.wav
+cloned_speech_*.wav
+cloned_output.wav
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# OS Files
+.DS_Store
+Thumbs.db
